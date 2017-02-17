@@ -47,27 +47,11 @@ Komondor automatically triggers the Full-mode for generating the network if the 
 | tpc_max                | int |  |
 | cca_min                | int |  |	
 | cca_default                | int |  |	
-| cca_default                | int |  |	
-| cca_default                | int |  |	
-| cca_default                | int |  |	
-
-
-
-(dBm)(dBm)(dBm)(dBm)(dBm)	cca_max(dBm)	tx_antenna_gain	rx_antenna_gain	channel_bonding_model	modulation_default
-node_id: id of the node
-primary_channel
-min_channel_allowed	
-max_channel_allowed	
-tpc_default(dBm)	
-cca_default(dBm)	
-x(m)	
-y(m)	
-z(m)	
-tx_antenna_gain	
-rx_antenna_gain	
-channel_bonding_model	
-destination_id	
-transmitting_flag
+| cca_max                | int |  |	
+| tx_antenna_gain                | int |  |	
+| rx_antenna_gain                | int |  |	
+| channel_bonding_model                | int |  |	
+| modulation_default                | int |  |	
 
 ## Partial-mode
 
@@ -75,32 +59,33 @@ Similarly to the Full-mode, Partial-mode is triggered when the input file is nam
 
 | Field         | Type | Description  |
 | :------------:|:----:| :------------|
-| num_channels                | int | Maximum number of channels allowed |
-
-* wlan_code:
-* AP_x [m]
-* AP_y [m]
-* AP_z [m]
-* min_sta_number	
-* max_sta_number
-* max_distance_sta
-* primary_channel
-* min_channel_allowed	
-* max_channel_allowed
-* CW: the Congestion Window for the Backoff generation to simulate the behaviour of the CSMA/CA protocol``
-* tpc_min(dBm)
-* tpc_default(dBm)
-* tpc_max(dBm)
-* cca_min(dBm)
-* cca_default(dBm)
-* cca_max(dBm)
-* tx_antenna_gain
-* rx_antenna_gain
-* channel_bonding_model	
-* modulation_default
+| wlan_code                | int |  |
+| node_type                | int |  |
+| wlan_code                | int |  |
+| destination_id                | int |  |
+| AP_x                | int |  |
+| AP_y                | int |  |
+| AP_z                | int |  |
+| min_sta_number                | int |  |
+| max_sta_number                | int |  |
+| max_distance_sta                | int |  |
+| primary_channel                | int |  |
+| min_channel_allowed                | int |  |
+| max_channel_allowed                | int |  |
+| CW                | int |  |
+| tpc_min                | int |  |
+| tpc_default                | int |  |
+| tpc_max                | int |  |
+| cca_min                | int |  |	
+| cca_default                | int |  |	
+| cca_max                | int |  |	
+| tx_antenna_gain                | int |  |	
+| rx_antenna_gain                | int |  |	
+| channel_bonding_model                | int |  |	
+| modulation_default                | int |  |	
 
 # Outputs
-* 
+
 
 # Compilation and execution
 
