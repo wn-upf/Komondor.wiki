@@ -5,22 +5,14 @@
  1. Inputs
  2. Outputs
  3. Compilation and execution
-
 2. System model
-
- 2.1 Medium Access Control
-
- 2.2 Channel Modelling
-
- 2.3 Modulation Coding Scheme
-
- 2.4 Traffic Modelling
-
- 2.5 Collisions Modelling 
-
+ 1. Medium Access Control
+ 2. Channel Modelling
+ 3. Modulation Coding Scheme
+ 4. Traffic Modelling
+ 5. Collisions Modelling 
 3. Main supported features
-
- 3.1 Channel Bonding
+ 1. Channel Bonding
 
 # What is Komondor?
 
