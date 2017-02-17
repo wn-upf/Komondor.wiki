@@ -1,19 +1,10 @@
 <div style="text-align:center"><img src ="https://github.com/wn-upf/Komondor/blob/master/Documentation/Images/komondor_logo.jpg" /></div>
 
 # Table of contents
-1. Item 1
-2. Item 2
-3. Item 3
-   * Item 3a
-   * Item 3b
-
 1. How to use it
-
- 1.1. Inputs
-
- 1.2. Outputs
-
- 1.3. Compilation and execution
+ * Inputs
+ * Outputs
+ * Compilation and execution
 
 2. System model
 
