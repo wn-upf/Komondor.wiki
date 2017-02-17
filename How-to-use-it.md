@@ -89,4 +89,6 @@ Similarly to the Full-mode, Partial-mode is triggered when the input file is nam
 
 # Compilation and execution
 
-To build 
+1. Use the build_local file to compile the code by introducing ".build_local" in the command line
+2. Run the code as follows:
+ 1. 
