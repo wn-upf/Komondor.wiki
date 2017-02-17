@@ -1,10 +1,7 @@
 <div style="text-align:center"><img src ="https://github.com/wn-upf/Komondor/blob/master/Documentation/Images/komondor_logo.jpg" /></div>
 
 # Table of contents
-1. How to use it
- 1. Inputs
- 2. Outputs
- 3. Compilation and execution
+1. [How to use it](https://github.com/wn-upf/Komondor/wiki/How-to-use-it)
 2. System model
  1. Medium Access Control
  2. Channel Modelling
