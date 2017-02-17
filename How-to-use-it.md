@@ -5,7 +5,7 @@ Komondor includes different ways of introducing information to generate WLANs, a
 The general information (which is shared between all the elements in the network) is introduced through the /input/input_system_conf.csv file. The information to be introduced in this file is:
 
 | Field         | Type | Description  |
-| ------------- |:----:| ------------:|
+| :------------:|:----:| :------------|
 | num_channels                | int | Maximum number of channels allowed |
 | basic_channel_bandwidth     | int |   Width of a single channel in MHz |
 | pdf_backoff                 | int |   Index of the Probability Density Function to be used to generate the Backoff |
@@ -30,10 +30,30 @@ In order to generate WLANs, Komondor provides two different approaches: the firs
 Komondor automatically triggers the Full-mode for generating the network if the name of the input file is "input_nodes_conf.csv", which must be located at the /input folder.
 
 | Field         | Type | Description  |
-| ------------- |:----:| ------------:|
+| :------------:|:----:| :------------|
 | node_code                | int |  |
-| node_code                | int |  |
-	node_type	wlan_code	destination_id	x(m)	y(m)	z(m)	primary_channel	min_channel_allowed	max_channel_allowed	CW	tpc_min(dBm)	tpc_default(dBm)	tpc_max(dBm)	cca_min(dBm)	cca_default(dBm)	cca_max(dBm)	tx_antenna_gain	rx_antenna_gain	channel_bonding_model	modulation_default
+| node_type                | int |  |
+| wlan_code                | int |  |
+| destination_id                | int |  |
+| x                | int |  |
+| y                | int |  |
+| z                | int |  |
+| primary_channel                | int |  |
+| min_channel_allowed                | int |  |
+| max_channel_allowed                | int |  |
+| CW                | int |  |
+| tpc_min                | int |  |
+| tpc_default                | int |  |
+| tpc_max                | int |  |
+| cca_min                | int |  |	
+| cca_default                | int |  |	
+| cca_default                | int |  |	
+| cca_default                | int |  |	
+| cca_default                | int |  |	
+
+
+
+(dBm)(dBm)(dBm)(dBm)(dBm)	cca_max(dBm)	tx_antenna_gain	rx_antenna_gain	channel_bonding_model	modulation_default
 node_id: id of the node
 primary_channel
 min_channel_allowed	
@@ -54,7 +74,7 @@ transmitting_flag
 Similarly to the Full-mode, Partial-mode is triggered when the input file is named "input_aps_conf.csv", which must also be located at the /input folder.
 
 | Field         | Type | Description  |
-| ------------- |:----:| ------------:|
+| :------------:|:----:| :------------|
 | num_channels                | int | Maximum number of channels allowed |
 
 * wlan_code:
