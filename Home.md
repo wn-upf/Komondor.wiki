@@ -1,6 +1,11 @@
 <div style="text-align:center"><img src ="https://github.com/wn-upf/Komondor/blob/master/Documentation/Images/komondor_logo.jpg" /></div>
 
 # Table of contents
+1. Item 1
+2. Item 2
+3. Item 3
+   * Item 3a
+   * Item 3b
 
 1. How to use it
 
